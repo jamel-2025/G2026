@@ -1,0 +1,9 @@
+{
+  "version": "1.0.1",
+  "date": "2026-12-21",
+  "download_url": "https://raw.githubusercontent.com/jamel-2025/G2026/main/g2026_update_1.0.1.zip",
+  "sha256": "f182a7017974974464cbe27add3d40a379e576c6026f7e76e964d2cd95b9a442",
+  "size_mb": "2.69",
+  "notes_ar": "نسخة تجريبية 1.0.1: تحديث واجهة مركز التنبيهات، توحيد مسمى فواتير إرجاع المشتريات والمبيعات، ونقل البيانات لمجلد DATA.",
+  "notes_fr": "Version test 1.0.1 : Centre d'alertes optimisé, libellés Avoirs unifiés et dossier DATA."
+}
