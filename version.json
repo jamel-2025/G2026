@@ -1,0 +1,9 @@
+{
+  "version": "1.0.2",
+  "date": "2026-12-21",
+  "download_url": "https://raw.githubusercontent.com/jamel-2025/G2026/main/g2026_update_1.0.2.zip",
+  "sha256": "68c8e7804ef703ccceeec9cb3993cd7bcc245c4df420dd8aeb1af284f6d8557b",
+  "size_mb": "2.69",
+  "notes_ar": "إصدار 1.0.2: التبديل الفوري بين العربية والفرنسية داخل المعاينة والطباعة، إضافة التحديث اليدوي من ملف ZIP محلي أو فلاشة، وإصلاح ألوان لوحة القيادة وعنوان «رقم» في الفواتير.",
+  "notes_fr": "Version 1.0.2 : Bascule Arabe/Français dans l'aperçu, mise à jour locale ZIP (clé USB), correctifs graphiques et titres arabes."
+}
